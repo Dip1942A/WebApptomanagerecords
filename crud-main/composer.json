@@ -1,0 +1,12 @@
+{
+    "name": "mulekotd/crud",
+    "require": {
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "authors": [
+        {
+            "name": "Mulekotd",
+            "email": "joaopedro.gama0675@gmail.com"
+        }
+    ]
+}
